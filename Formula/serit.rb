@@ -1,8 +1,8 @@
 class Serit < Formula
   desc "Touch Bar app that stays put: dock, now playing, volume, brightness, weather"
   homepage "https://github.com/AlparslanSemiz/Serit"
-  url "https://github.com/AlparslanSemiz/Serit/archive/refs/tags/v1.3.0.tar.gz"
-  sha256 "7487e9fae7219d7943211001a5dd7ce32ba986e5958a30b663223f94e1b8d6fc"
+  url "https://github.com/AlparslanSemiz/Serit/archive/refs/tags/v1.4.0.tar.gz"
+  sha256 "c26835160710ac6845e864b2a9ab7d0973d450d7df847bbb350c434d938cfd80"
   license "MIT"
 
   depends_on :macos
